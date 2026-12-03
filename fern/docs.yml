@@ -55,30 +55,30 @@ navbar-links:
 
 colors:
   accent-primary:
-    dark: "#f5b800"
-    light: "#b8860b"
+    dark:  "#f5b800"
+    light: "#c48f00"
   background:
-    dark: "#060b18"
-    light: "#f5f2e8"
+    dark:  "#111111"
+    light: "#f2f2f2"
   border:
-    dark: "#1a2744"
-    light: "#d4c88c"
+    dark:  "#2d2d2d"
+    light: "#e0e0e0"
   card-background:
-    dark: "#0d1626"
+    dark:  "#1c1c1c"
     light: "#ffffff"
   sidebar-background:
-    dark: "#080f1e"
-    light: "#ede9d8"
+    dark:  "#0d0d0d"
+    light: "#f8f8f8"
   header-background:
-    dark: "#0d1626"
-    light: "#ede9d8"
+    dark:  "#111111"
+    light: "#ffffff"
 
 theme:
   page-actions: toolbar
   footer-nav: minimal
 
 logo:
-  dark: docs/assets/logo-dark.svg
+  dark:  docs/assets/logo-dark.svg
   light: docs/assets/logo-light.svg
   height: 26
 
@@ -89,7 +89,7 @@ css:
 
 typography:
   headingsFont:
-    name: Space Grotesk
+    name: Inter
   bodyFont:
     name: Inter
   codeFont:

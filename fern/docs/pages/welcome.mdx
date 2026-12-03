@@ -6,47 +6,115 @@ hide-nav-links: true
 hide-feedback: true
 ---
 
-<div className="vitrine-hero">
+<div className="se-hero">
   <img
     src="../assets/plane-mode.webp"
-    className="vitrine-hero-img"
-    alt="Airplane Mode — FIDS API"
+    className="se-hero-bg"
+    alt=""
+    aria-hidden="true"
   />
-  <div className="vitrine-hero-overlay" />
-  <div className="vitrine-hero-content">
-    <div className="vitrine-eyebrow">Real-time Flight Status API</div>
-    <h1 className="vitrine-title">Every flight.<br/>One API.</h1>
-    <p className="vitrine-subtitle">
+  <div className="se-hero-overlay" />
+  <div className="se-hero-content">
+    <div className="se-hero-eyebrow">Real-time Flight Status API</div>
+    <h1 className="se-hero-title">Every flight.<br/>One API.</h1>
+    <p className="se-hero-desc">
       Query active flights across any airport, track delays in real time,
       and retrieve full departure & arrival details — gate, terminal, aircraft included.
     </p>
-    <div className="vitrine-actions">
-      <a href="/quickstart" className="vitrine-btn vitrine-btn-primary">Quick Start →</a>
-      <a href="/flights-api" className="vitrine-btn vitrine-btn-ghost">API Reference</a>
+    <div className="se-hero-actions">
+      <a href="/quickstart" className="se-btn se-btn-primary">Quick Start →</a>
+      <a href="/flights-api" className="se-btn se-btn-ghost">API Reference</a>
     </div>
   </div>
 </div>
 
-<div className="vitrine-stats">
-  <div className="vitrine-stat">
-    <span className="vitrine-stat-value">2</span>
-    <span className="vitrine-stat-label">Endpoints</span>
-  </div>
-  <div className="vitrine-stat">
-    <span className="vitrine-stat-value">8</span>
-    <span className="vitrine-stat-label">Flight statuses</span>
-  </div>
-  <div className="vitrine-stat">
-    <span className="vitrine-stat-value">REST</span>
-    <span className="vitrine-stat-label">Protocol</span>
-  </div>
-  <div className="vitrine-stat">
-    <span className="vitrine-stat-value">JSON</span>
-    <span className="vitrine-stat-label">Response format</span>
-  </div>
+<div className="se-section-header">
+  <div className="se-section-label">Explore</div>
+  <h2 className="se-section-title">Endpoints & Resources</h2>
 </div>
 
-<div className="vitrine-section-label">Endpoints</div>
+<div className="se-card-grid">
+  <a href="/flights-api" className="se-card">
+    <div className="se-card-visual">
+      <img src="../assets/plane-mode.webp" alt="List flights" />
+    </div>
+    <div className="se-card-body">
+      <div className="se-card-badges">
+        <span className="se-badge se-badge-get">GET</span>
+        <span className="se-badge se-badge-dark">Flights</span>
+      </div>
+      <div className="se-card-title">List Active Flights</div>
+      <div className="se-card-desc">Returns all currently active flights. Filter by any IATA airport code — CDG, JFK, FCO and more.</div>
+      <div className="se-card-meta">
+        <span className="se-card-meta-label">Endpoint</span>
+        <span>/flights</span>
+      </div>
+    </div>
+  </a>
+
+  <a href="/flights-api#get-flightCode" className="se-card">
+    <div className="se-card-visual">
+      <div className="se-card-visual-gradient" style={{background: "linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%)"}}>
+        <span className="se-card-visual-icon">✈️</span>
+      </div>
+    </div>
+    <div className="se-card-body">
+      <div className="se-card-badges">
+        <span className="se-badge se-badge-get">GET</span>
+        <span className="se-badge se-badge-dark">Flights</span>
+      </div>
+      <div className="se-card-title">Get Flight Details</div>
+      <div className="se-card-desc">Full information for a specific flight — gate, terminal, aircraft, actual vs. scheduled times.</div>
+      <div className="se-card-meta">
+        <span className="se-card-meta-label">Endpoint</span>
+        <span>/flights/{"{flightCode}"}</span>
+      </div>
+    </div>
+  </a>
+
+  <a href="/quickstart" className="se-card">
+    <div className="se-card-visual">
+      <div className="se-card-visual-gradient" style={{background: "linear-gradient(135deg, #111827 0%, #1f2937 50%, #374151 100%)"}}>
+        <span className="se-card-visual-icon">⚡</span>
+      </div>
+    </div>
+    <div className="se-card-body">
+      <div className="se-card-badges">
+        <span className="se-badge se-badge-dark">Guide</span>
+      </div>
+      <div className="se-card-title">Quick Start</div>
+      <div className="se-card-desc">Make your first API call in minutes. Examples in curl, Python, and JavaScript — with real responses.</div>
+      <div className="se-card-meta">
+        <span className="se-card-meta-label">Category</span>
+        <span>Getting Started</span>
+      </div>
+    </div>
+  </a>
+
+  <a href="/flight-statuses" className="se-card">
+    <div className="se-card-visual">
+      <div className="se-card-visual-gradient" style={{background: "linear-gradient(135deg, #18181b 0%, #27272a 50%, #3f3f46 100%)"}}>
+        <span className="se-card-visual-icon">📊</span>
+      </div>
+    </div>
+    <div className="se-card-body">
+      <div className="se-card-badges">
+        <span className="se-badge se-badge-dark">Reference</span>
+      </div>
+      <div className="se-card-title">Flight Statuses</div>
+      <div className="se-card-desc">All 8 operational statuses explained — from <code>scheduled</code> to <code>cancelled</code>, with lifecycle diagram.</div>
+      <div className="se-card-meta">
+        <span className="se-card-meta-label">Category</span>
+        <span>Reference</span>
+      </div>
+    </div>
+  </a>
+</div>
+
+<div className="se-section-header" style={{marginTop: "1rem"}}>
+  <div className="se-section-label">Endpoints</div>
+  <h2 className="se-section-title">API Endpoint Board</h2>
+</div>
 
 <div className="fids-board">
   <div className="fids-board-header">
@@ -75,36 +143,6 @@ hide-feedback: true
     <span><span className="fids-status-badge active">ACTIVE</span></span>
   </div>
 </div>
-
-<div className="vitrine-section-label" style={{marginTop: "2.5rem"}}>What you get</div>
-
-<div className="vitrine-features">
-  <div className="vitrine-feature">
-    <span className="vitrine-feature-icon">🛫</span>
-    <div className="vitrine-feature-title">Real-time Status</div>
-    <div className="vitrine-feature-desc">8 operational statuses from <code>scheduled</code> to <code>cancelled</code>. Always know where a flight stands.</div>
-  </div>
-  <div className="vitrine-feature">
-    <span className="vitrine-feature-icon">🗺️</span>
-    <div className="vitrine-feature-title">Airport Filtering</div>
-    <div className="vitrine-feature-desc">Pass any IATA code — <code>CDG</code>, <code>JFK</code>, <code>FCO</code> — to filter flights by origin or destination.</div>
-  </div>
-  <div className="vitrine-feature">
-    <span className="vitrine-feature-icon">📋</span>
-    <div className="vitrine-feature-title">Full Flight Data</div>
-    <div className="vitrine-feature-desc">Gate, terminal, aircraft type, delay minutes, actual vs. scheduled times — everything in one response.</div>
-  </div>
-</div>
-
-<div className="vitrine-section-label">Quick start</div>
-
-```bash title="Your first request"
-curl -u user:pass https://api.cointet.com/flights?airport=CDG
-```
-
-```bash title="Retrieve a specific flight"
-curl -u user:pass https://api.cointet.com/flights/AF011
-```
 
 <Note>
 All endpoints return `application/json`. Timestamps are ISO 8601 UTC — e.g. `2026-11-23T08:30:00Z`. See the [Quick Start](/quickstart) guide for full examples in curl, Python, and JavaScript.
